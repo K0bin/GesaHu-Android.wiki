@@ -1,5 +1,3 @@
-# Privacy policy
-
 GesaHu for Android allowes students to interact with the GesaHu website.
 I do not collect personal user data that would allow me to identify specific users.
 
