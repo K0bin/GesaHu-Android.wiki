@@ -1,5 +1,11 @@
 # Privacy Policy
 
+GesaHu for Android allows students to interact with the GesaHu website. I do not collect personal user data that would allow me to identify specific users.
+
+Whilst the app does access the user's calendar, it only does so in order to add events, never to read or collect any calendar information.
+
+I may however collect anonymous data used to analyze the usage of the app such as the IP-address, device information, an estimated age, the number of visits as well as similiar behavioural information. This information gets processed by the third party analytics provider Firebase which is owned by Google.
+
 Robin Kertels built the GesaHu app as a Free app. This SERVICE is provided by Robin Kertels at no cost and is intended for use as is.
 
 This page is used to inform website visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
