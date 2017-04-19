@@ -1,4 +1,4 @@
-GesaHu for Android allowes students to interact with the GesaHu website.
+GesaHu for Android allows students to interact with the GesaHu website.
 I do not collect personal user data that would allow me to identify specific users.
 
 Whilst the app does access the user's calendar, it only does so in order to add events, never to read or collect any calendar information.
